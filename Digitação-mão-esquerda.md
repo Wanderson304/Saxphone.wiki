@@ -1,0 +1,1 @@
+**Digitação mão esquerda**
