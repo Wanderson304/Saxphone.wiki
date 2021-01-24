@@ -3,5 +3,7 @@
 
 **Dicas** 
 
+[Boquilha, palheta e abraçadeira: como montar corretamente. SAXOFONE E CLARINETE // Suelen Mondini](https://www.youtube.com/watch?v=PId-RBRyq2E) <br>
+[Saiba como Hidratar uma Palheta de Bambu](https://www.youtube.com/watch?v=kTG2hsYIL84) <br>
 
 **Truques**
